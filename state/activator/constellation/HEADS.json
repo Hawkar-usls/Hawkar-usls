@@ -1,9 +1,9 @@
 {
-  "heads_hash": "de78ba6914c6c1e717145abf7ceed1dfc5f583a62476bb6d95f78e436a8db5ba",
+  "heads_hash": "25a8cbbf47b1bc4c16d7b8be13c1aeafe9b72d6e2808117efd5a7827c6a3617c",
   "members": {
     "Hawkar-usls/-Terminal-for-Janus": {
       "branch": "main",
-      "head_sha": "dc5499c83b8afedef035f0cdadbfb1a3910f5385",
+      "head_sha": "2f162a34f8a562ee5274831229aa2b72c0be1d82",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "operator_hands",
@@ -115,7 +115,7 @@
     },
     "Hawkar-usls/Hrain": {
       "branch": "main",
-      "head_sha": "821f2f8c30b316ecde44a9f4cdccb99addb2d106",
+      "head_sha": "1b6537a8128dd30e0ab511db7ea91642be5e5d04",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "left_context",
@@ -131,7 +131,7 @@
     },
     "Hawkar-usls/Janus-Cosmos": {
       "branch": "main",
-      "head_sha": "44db6236d0355cafe690e287a9e300b7dd987d4b",
+      "head_sha": "fd171167581e160ecb8436bbcbbf8f59a1bc165f",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "observatory",
@@ -139,7 +139,7 @@
     },
     "Hawkar-usls/Janus-Demiurge": {
       "branch": "main",
-      "head_sha": "5657f4b09de9725420a5efcc5dbf246630b5ef9c",
+      "head_sha": "18d0e2dea99e3471a18bdb84e2fdf5164c837a92",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "orchestrator",
@@ -147,7 +147,7 @@
     },
     "Hawkar-usls/Janus-Fundamentum": {
       "branch": "main",
-      "head_sha": "532932722fbb114176cf382b83da532fafd3d4a1",
+      "head_sha": "c16ba132109f146f59cdb52a90b64fe1a608776f",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "proof_spine",
@@ -243,7 +243,7 @@
     },
     "Hawkar-usls/aura-oracle-tg": {
       "branch": "main",
-      "head_sha": "507ce9b637785d78b127bd7b824e60615452779e",
+      "head_sha": "e89ac0f1ce1655713755415333a0fce54981ab86",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "symbolic_imagination",
@@ -267,7 +267,7 @@
     },
     "Hawkar-usls/iNaiHR": {
       "branch": "main",
-      "head_sha": "480deb433e8089445d1af87b353f96a00f1f29b5",
+      "head_sha": "dee96152c92223d424a179fa05893e1b68e207d4",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "right_association",
@@ -307,7 +307,7 @@
     },
     "Hawkar-usls/janus-meta-registry": {
       "branch": "main",
-      "head_sha": "20e75c6c538f03b884f4b0c92c5cbd0a1ec47e67",
+      "head_sha": "147e842329f48ebbcf9d16a27750c8bb1a1f6002",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "memory",
@@ -354,10 +354,10 @@
       "repository": "Hawkar-usls/xiaozhi-esp32"
     }
   },
-  "model_digest": "d19eda46e25c1faf353d41bf97f409a97a0e5f0a4e62e703eec8a07fad61646c",
+  "model_digest": "b2242e0dca6fafa8e89e7e265d7732ada1f1b95c263ff82e85090d3e48068812",
   "model_id": "JANUS",
   "persistent_state_branches_are_sensory_inputs": false,
   "schema": "janus.constellation.heads.v1",
-  "updated_at": 1796432009.939834,
+  "updated_at": 1796459577.6140618,
   "watched_branch_policy": "EXACT_MODEL_MEMBER_BRANCHES_ONLY"
 }
