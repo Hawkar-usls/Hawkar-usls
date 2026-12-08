@@ -4,8 +4,8 @@
   "command_authority_granted": false,
   "external_effect_authorized": false,
   "fresh_stimulus": false,
-  "observation_hash": "db27b959157a1693bca98798c2663b9a5d65f26acfd2bde24e96587f70eacc49",
-  "observed_at": 1796632173.7518353,
+  "observation_hash": "e25793d78cf22083a261c1a2d7a2893a0d989cf04cea14b68251211d355bf946",
+  "observed_at": 1796696097.472816,
   "schema": "janus.activator.architecture_observation.v0.6.2",
-  "workflow_run_id": "47780624933"
+  "workflow_run_id": "47969076396"
 }
