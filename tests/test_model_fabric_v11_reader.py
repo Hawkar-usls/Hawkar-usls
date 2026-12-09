@@ -89,3 +89,36 @@ def test_unsafe_repository_and_branch_are_rejected_before_git():
         raise AssertionError("unsafe branch must fail")
 
     assert fake.calls == []
+
+def test_cinema_sha256_git_ref_remains_exact():
+    sha = "a" * 64
+    fake = FakeGit([Result(0, f"{sha}\trefs/heads/main\n")])
+    def forbidden(*args, **kwargs):
+        raise AssertionError("No REST fallback for valid exact Git OID")
+    reader = GitHubRepositoryReaderV11(git_runner=fake, opener=forbidden)
+    assert reader.branch_head("Hawkar-usls/Janus_Cinema") == sha
+
+def test_sha256_rest_fallback_and_reject_invalid_oid():
+    import json
+    class Response:
+        def __init__(self, sha): self.sha = sha
+        def read(self): return json.dumps({"commit":{"sha":self.sha}}).encode()
+    for oid, expected in [("b"*64, "b"*64), ("g"*64, None), ("b"*63, None)]:
+        reader = GitHubRepositoryReaderV11(git_runner=FakeGit([Result(1)]), opener=lambda *a, **kw: Response(oid))
+        assert reader.branch_head("Hawkar-usls/Janus_Cinema") == expected
+
+def test_tree_reader_preserves_sha256_reference():
+    from janus_spi.file_fabric import GitHubTreeReader, FileFabricError
+    import pytest
+    calls=[]
+    class Response:
+        def read(self): return b'{"tree":[],"truncated":false}'
+    def opener(req, **kw):
+        calls.append(req.full_url)
+        return Response()
+    reader=GitHubTreeReader(opener=opener)
+    oid="c"*64
+    assert reader.recursive_tree("Hawkar-usls/Janus_Cinema",oid)["tree"]==[]
+    assert calls[-1].endswith("/git/trees/"+oid+"?recursive=1")
+    for invalid in ("g"*64,"c"*63):
+        with pytest.raises(FileFabricError): reader.recursive_tree("Hawkar-usls/Janus_Cinema",invalid)

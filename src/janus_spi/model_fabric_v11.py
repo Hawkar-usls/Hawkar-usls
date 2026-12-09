@@ -10,7 +10,7 @@ from .model_fabric import GitHubRepositoryReader, ModelFabricCompiler
 
 _REPOSITORY_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 _BRANCH_RE = re.compile(r"^[A-Za-z0-9._/-]+$")
-_SHA40_RE = re.compile(r"^[0-9a-f]{40}$")
+_GIT_OID_RE = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
 
 
 class GitHubRepositoryReaderV11(GitHubRepositoryReader):
@@ -116,7 +116,7 @@ class GitHubRepositoryReaderV11(GitHubRepositoryReader):
                 if len(fields) != 2 or fields[1] != f"refs/heads/{branch}":
                     continue
                 sha = fields[0].lower()
-                if _SHA40_RE.fullmatch(sha):
+                if _GIT_OID_RE.fullmatch(sha):
                     self._git_head_cache[key] = sha
                     return sha
         head = super().branch_head(repository, branch)

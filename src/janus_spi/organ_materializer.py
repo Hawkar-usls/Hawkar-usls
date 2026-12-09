@@ -13,7 +13,7 @@ from typing import Any, Dict, Mapping, Optional
 
 from .activator import canonical_hash
 
-_SHA40 = re.compile(r"^[0-9a-f]{40}$")
+_GIT_OID = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
 _HASH64 = re.compile(r"^[0-9a-f]{64}$")
 
 
@@ -133,13 +133,16 @@ class OrganMaterializer:
     def _checkout_exact(self, key: str, member: Mapping[str, Any]) -> tuple[Path, str]:
         repo = str(member.get("repository") or "")
         sha = str(member.get("head_sha") or "")
-        if not repo or _SHA40.fullmatch(sha) is None:
+        if not repo or _GIT_OID.fullmatch(sha) is None:
             raise OrganMaterializationError(f"LOCKED_REPOSITORY_OR_SHA_REQUIRED:{key}")
         dest = self.workspace / key.replace(":", "__")
         if dest.exists():
             shutil.rmtree(dest)
         dest.mkdir(parents=True)
-        init = self._run([self.git_bin, "init", "-q"], cwd=dest)
+        init_args = [self.git_bin, "init", "-q"]
+        if len(sha) == 64:
+            init_args.append("--object-format=sha256")
+        init = self._run(init_args, cwd=dest)
         if init.returncode != 0:
             raise OrganMaterializationError(f"GIT_INIT_FAILED:{key}:{init.stderr[-300:]}")
         remote = self._run([self.git_bin, "remote", "add", "origin", f"https://github.com/{repo}.git"], cwd=dest)

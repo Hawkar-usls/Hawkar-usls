@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -43,8 +44,8 @@ class GitHubTreeReader:
         return json.loads(response.read().decode("utf-8"))
 
     def recursive_tree(self, repository: str, sha: str) -> Dict[str, Any] | None:
-        if len(str(sha)) != 40:
-            raise FileFabricError("EXACT_SHA40_REQUIRED")
+        if not re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", str(sha)):
+            raise FileFabricError("EXACT_GIT_OID_REQUIRED")
         owner, name = repository.split("/", 1)
         url = (
             f"{self.api_base}/repos/{urllib.parse.quote(owner)}/{urllib.parse.quote(name)}"

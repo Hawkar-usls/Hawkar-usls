@@ -3,6 +3,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -65,7 +66,7 @@ class GitHubRepositoryReader:
         if value is None:
             return None
         sha = str(((value or {}).get("commit") or {}).get("sha") or "")
-        return sha if len(sha) == 40 else None
+        return sha if re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", sha) else None
 
     def json_file(
         self,
