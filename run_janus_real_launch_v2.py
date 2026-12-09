@@ -167,7 +167,10 @@ def main() -> int:
         args.manifest,
         reader=GitHubRepositoryReaderV11(),
     ).compile()
+    # Preserve the actual rejected model lock for diagnosis, never promote it.
+    _write_json(args.model_lock_out, model_lock)
     if model_lock.get("ready") is not True:
+        print("REAL_LAUNCH_V2_MODEL_FAILURES="+json.dumps(model_lock.get("failures"), sort_keys=True), flush=True)
         raise SystemExit("REAL_LAUNCH_V2_MODEL_FABRIC_NOT_READY")
     if model_lock.get("optional_unavailable"):
         raise SystemExit("REAL_LAUNCH_V2_MODEL_OPTIONAL_UNAVAILABLE")
