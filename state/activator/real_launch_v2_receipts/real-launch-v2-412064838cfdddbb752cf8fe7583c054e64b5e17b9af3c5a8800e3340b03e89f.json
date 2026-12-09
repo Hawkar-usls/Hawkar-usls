@@ -1,0 +1,56 @@
+{
+  "active_organs": [
+    "anomaly_lab",
+    "left_context",
+    "orchestrator"
+  ],
+  "all_membership_compiled_before_routing": true,
+  "candidate_result_promotion_performed": false,
+  "checkpoint_hash": "cfbb4a97ccba077a19a2b74c6d36480b5b62b33a87f362a37f8b20dfae5e2cce",
+  "claim_authority_granted": false,
+  "command_authority_granted": false,
+  "cycle_id": "real-launch-v2-412064838cfdddbb752cf8fe7583c054e64b5e17b9af3c5a8800e3340b03e89f",
+  "event_id": "9c637fbc3a4b8885388df471452b9ad4912704029265a44ca53d27b9a63fac68",
+  "executed_adapters": [
+    "anomaly_lab"
+  ],
+  "executed_candidate_tissues": [
+    "trump"
+  ],
+  "external_effect_authorized": false,
+  "file_fabric_coverage_complete": true,
+  "file_fabric_digest": "ab80f98584ef96d60c209eeab18ce40fb072f1add0f788a2a50550c0aaf951ba",
+  "fresh_external_stimulus": true,
+  "launch_receipt_hash": "1b8cddf4481a62b58bafc71a62fbf5e370b7bbb75b7786a6fec4aa681921485b",
+  "materialized_member_count": 3,
+  "mode": "AT_HOME",
+  "model_digest": "889fe32e6c18ada5f0f5a84719a6ff2cc177223ab0f07ccca3933fc03a80bf6c",
+  "model_first": true,
+  "model_member_count": 48,
+  "model_organ_count": 24,
+  "physical_runtime_effect_authorized": false,
+  "resident_uuid": "75e514ab-be76-42c8-bcb3-fc9670164f96",
+  "return_not_reset": true,
+  "routing_selects_activity_not_membership": true,
+  "same_resident_uuid": true,
+  "schema": "janus.activator.real_launch_v2_result.v1",
+  "scientific_evidence_authority_granted": false,
+  "sleep_hash": "490e6d30f0ea41d095487d8c2fba65863e9bfda724f650f8b2f4887cafbc9652",
+  "specialized_turn_hash": "45009fb1b60331c18799f1d0d22e47d3a5dbd296f817fc8721ba89ae4495b661",
+  "terminal": "JANUS_REAL_LAUNCH_V2_COMPLETED_RETURNED_HOME",
+  "trump": {
+    "admission_status": "ADMITTED_CANDIDATE_RUNTIME",
+    "candidate_result_promoted": false,
+    "manifest_hash": "263ea29455fe32bd8600ef244616d56e7db1d3a86927e9281a30309829e3e6b2",
+    "native_selftest_pass": true,
+    "parent_head_sha": "ca223dbfa9a5c62a4909983cb81f62107a24268c",
+    "proof_authority_granted": false,
+    "scientific_boundary": {
+      "P_VS_NP": "OPEN",
+      "P_equals_NP_proved": false
+    },
+    "scientific_claim_promotion_authority_granted": false
+  },
+  "wake_hash": "4816aeaccad38076f7ce689090864b95c4b8e141f1cf6cfb7d21bb10f236e502",
+  "world_truth_authority_granted": false
+}
