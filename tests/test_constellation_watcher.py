@@ -222,3 +222,18 @@ def test_persistent_state_branch_is_not_part_of_sensory_snapshot(tmp_path: Path)
     branches = {row["branch"] for row in heads["members"].values()}
     assert "janus/activator-state" not in branches
     assert result["pending_stimulus_count"] == 0
+
+def test_full_sha256_constellation_member_keeps_exact_identity(tmp_path):
+    from janus_spi.constellation_watcher import snapshot_from_model_lock
+    lock = model_lock("a" * 40, "b" * 64)
+    member = lock["members"]["memory"]
+    member["repository"] = "Hawkar-usls/Janus_Cinema"
+    snapshot = snapshot_from_model_lock(lock)
+    assert snapshot["Hawkar-usls/Janus_Cinema"]["head_sha"] == "b" * 64
+    watcher = ConstellationWatcher(tmp_path, now_fn=lambda: 1.0)
+    watcher.scan(lock)
+    assert watcher.verify()["ok"] is True
+    for invalid in ("b" * 63, "b" * 65, "g" * 64):
+        member["head_sha"] = invalid
+        with pytest.raises(ConstellationWatcherError, match="MEMBER_HEAD_INVALID"):
+            snapshot_from_model_lock(lock)
