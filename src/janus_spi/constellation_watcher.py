@@ -59,7 +59,7 @@ def snapshot_from_model_lock(model_lock: Mapping[str, Any]) -> Dict[str, Dict[st
         if not repository or not head_sha or not branch:
             continue
         _require(
-            len(head_sha) == 40 and all(c in "0123456789abcdef" for c in head_sha.lower()),
+            len(head_sha) in (40, 64) and all(c in "0123456789abcdef" for c in head_sha.lower()),
             f"MEMBER_HEAD_INVALID:{repository}",
         )
         if repository in snapshot:
