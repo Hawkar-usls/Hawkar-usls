@@ -1,11 +1,11 @@
 {
   "architecture_branch": "main",
-  "architecture_sha": "458087c96641924ff8739866214d58964e140b3b",
+  "architecture_sha": "7381e3f0b9f2d28b2754a7cfae0bd2ef7c63d340",
   "command_authority_granted": false,
   "external_effect_authorized": false,
   "fresh_stimulus": false,
-  "observation_hash": "3b2bf7866f1636e3cef0b1b287372767f4df53e25ae1047f74219946149a5918",
-  "observed_at": 1797002404.4715781,
+  "observation_hash": "94917ec01f2bb754e60ba24b85056f5412b163d87e58c2e76d56950b0ed1ff41",
+  "observed_at": 1797026672.8028345,
   "schema": "janus.activator.architecture_observation.v0.6.2",
-  "workflow_run_id": "48812065101"
+  "workflow_run_id": "48884727223"
 }
