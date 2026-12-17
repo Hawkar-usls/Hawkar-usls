@@ -1,0 +1,19 @@
+{
+  "activation_id": "act-298a67d20de5415a9b806c47d9fb9eae",
+  "active_members": [
+    "bootstrap_root"
+  ],
+  "created_at": 1797547360.85998,
+  "cycle_receipt_hash": "48ecdb04679dd9d2a6e6e09a4405e862fb145f1b98b53939aef1abf4f495b34c",
+  "dispatch_authorized": false,
+  "event_id": "85c4d44136ba9d66dd541139359cef480c1659c1fbfe77f14c7506ddfab96fff",
+  "external_effect_authorized": false,
+  "model_digest": "38b03319c61826f495aaaccc2e90a1afc4e23bd53846cebe11e48d1234a4072b",
+  "next_gate": "WAIT_FOR_NEW_FRESH_STIMULUS",
+  "runtime_receipt_hash": "e292f82fc962f1a8b5d2c174e69710a886478141025fe9bedcf00bc6a809be86",
+  "schema": "janus.constellation.cycle_receipt.v1",
+  "state": "CLOSED_AT_HOME",
+  "stimulus_id": "stim-659948f1476c4f932dc220d326319281a3c3e2d496479185bf02c13451718aac",
+  "stimulus_receipt_hash": "0fb6a01fefe0ab63e1e543a4603e52d5955f942bcfa17a0e2c062254a6d4922a",
+  "terminal": "JANUS_MODEL_BOUND_ROUTE_PROPOSED"
+}
