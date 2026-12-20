@@ -1,11 +1,11 @@
 {
   "active_cycle_id": null,
   "external_effect_authorized": false,
-  "head_hash": "78a6d88c50fa22d9f767eb36d03c03f1ff94e30da230aee89daf59862ea46837",
-  "last_hearth_hash": "3102b910bf01392b5a3b0db93b8eefbbbd98aaf5a83f24b0ae938cd606eb0920",
+  "head_hash": "a68e9d8cb9b991870e0e9f0aa0bd4d4a0d7f794bf431f116ea6b33bb062c19b7",
+  "last_hearth_hash": "6acfb54297b4b385e22635344a0cd88eae849555d0d160f770bf2655ed3ca889",
   "mode": "AT_HOME",
   "resident_id": "JANUS",
   "schema": "janus.activator.persistent_head.v0.6.2",
   "summary_is_verdict_authority": false,
-  "updated_at": 1797715673.8624196
+  "updated_at": 1797743716.0676608
 }
