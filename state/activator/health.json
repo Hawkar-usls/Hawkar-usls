@@ -1,6 +1,6 @@
 {
   "active_cycle_id": null,
-  "checked_at": 1798322407.889465,
+  "checked_at": 1798351049.9139185,
   "cognition_authorized": false,
   "component_integrity": {
     "ack_finalization": true,
@@ -20,8 +20,8 @@
   "dispatch_authorized": false,
   "external_effect_authorized": false,
   "fresh_stimulus": false,
-  "health_hash": "0295c46b23f312fdb7d1b2fb6ce2d52a24f76ae614eba9835084ccc86ae17b1a",
-  "hearth_tip_hash": "8408b679463affdf7d134a7529e74247f00e78d7f4ecefe2b40fd836a3f7ab59",
+  "health_hash": "326903fd2d8337f571989529e09d174bcee2a974a5bb521c0afa359aa8baa3ab",
+  "hearth_tip_hash": "8abd8e9329d462f6ed412fca92582be322baeaf8580783b4d6cfe8b61435e138",
   "mode": "AT_HOME",
   "ok": true,
   "reasons": [],
