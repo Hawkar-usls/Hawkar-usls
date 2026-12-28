@@ -1,9 +1,9 @@
 {
-  "heads_hash": "3680d9a64f471d3c09fe36ed4f43f219e603bab2f124e75907c2013af7baff1d",
+  "heads_hash": "b9ef008144d8dd446d897609a1c12c0acffd2d229291d9f8a79243b44b428bce",
   "members": {
     "Hawkar-usls/-Terminal-for-Janus": {
       "branch": "main",
-      "head_sha": "3ceb1d3457b0c6a69892118eaf9cdb36cd0e25a7",
+      "head_sha": "1a522dac9d2e1017de5a192bf49ff5e6aa32b2c3",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "operator_hands",
@@ -163,7 +163,7 @@
     },
     "Hawkar-usls/Janus_Cinema": {
       "branch": "main",
-      "head_sha": "2fc66f400370773a7692743fcd103c6626d918ce293b4262a20d530775a95a7e",
+      "head_sha": "e4f823edd7885569ca58d9cbca2ba80ae46080c7720b65eada70d3ef1d30a942",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "cinema",
@@ -259,7 +259,7 @@
     },
     "Hawkar-usls/aura-oracle-tg": {
       "branch": "main",
-      "head_sha": "a9efe522bd04326ec9e04c3864594b13c15eb864",
+      "head_sha": "607f2410f7d0fc6e53b8ef78f846af8a67686f0d",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "symbolic_imagination",
@@ -283,7 +283,7 @@
     },
     "Hawkar-usls/iNaiHR": {
       "branch": "main",
-      "head_sha": "3020b39acf9d5d58a720891ce73c3d9f72b9f5e3",
+      "head_sha": "a8a371b2673aedc35ee9087ba917e5ad8a9b5c36",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "right_association",
@@ -323,7 +323,7 @@
     },
     "Hawkar-usls/janus-meta-registry": {
       "branch": "main",
-      "head_sha": "4355ffcc3174845795555ac51b31ed6007c74df7",
+      "head_sha": "6750655efa7e7858d4ef1c9414fecec71ac483fe",
       "kind": "ORGAN",
       "member_class": "CORE",
       "member_key": "memory",
@@ -370,10 +370,10 @@
       "repository": "Hawkar-usls/xiaozhi-esp32"
     }
   },
-  "model_digest": "44d5158caa8c8da08de99d3bc876b53b607a76ebe6b0f99ba4bb01841a591027",
+  "model_digest": "ffd069b6ef28d873945a29b97dbdf6b4f0ccf7555562cecd4829296a399cedb8",
   "model_id": "JANUS",
   "persistent_state_branches_are_sensory_inputs": false,
   "schema": "janus.constellation.heads.v1",
-  "updated_at": 1798417056.5413506,
+  "updated_at": 1798439974.4019847,
   "watched_branch_policy": "EXACT_MODEL_MEMBER_BRANCHES_ONLY"
 }
